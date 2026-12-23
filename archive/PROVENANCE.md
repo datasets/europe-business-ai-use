@@ -16,7 +16,7 @@ Left out: the euro area average (its membership changes from year to year), firm
 
 ## New tables in December 2026
 
-Eurostat's note of 10 December 2026 (https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf): from 15 December 2026 the old tables, isoc_eb_ai and isoc_eb_ain2, are archived with data up to 2025, and new ones carry 2026 under NACE Rev. 2.1, with "estimated figures for the period 2021-2025" for selected breakdowns. Totals by country for 2021 to 2025 are the same in both, except that the new tables round to one decimal. Only the industry figures carry the "estimated" flag.
+Eurostat's note of 10 December 2026 (https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf): from 15 December 2026 the old tables, isoc_eb_ai and isoc_eb_ain2, are archived with data up to 2025, and new ones carry 2026 under NACE Rev. 2.1, with "estimated figures for the period 2021-2025" for selected breakdowns. Totals by country for 2021 to 2025 are the same in both, except that the new tables round to one decimal. That is why Eurostat's December 2025 news said 20.0% for 2025 and 7.7% for 2021 and the new table gives 19.9 and 7.6. Only the industry figures carry the "estimated" flag.
 
 ## What makes the years comparable
 

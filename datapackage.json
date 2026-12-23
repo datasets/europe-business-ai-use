@@ -98,7 +98,7 @@
     {
       "name": "by-country",
       "title": "In the Netherlands and Denmark 59% of businesses use AI; in Romania 12% do",
-      "description": "Share of businesses with ten or more staff using at least one kind of AI, in the 33 countries with 2026 figures and the EU as a whole. Moldova has no 2021 figure.",
+      "description": "Share of businesses with ten or more staff using at least one kind of AI, in the 33 countries with 2026 figures and the EU as a whole. Moldova has no 2021 figure. The way of counting changed in between in the Netherlands, France and Sweden.",
       "resources": [
         "business-ai-use"
       ],
@@ -806,7 +806,7 @@
           {
             "name": "level",
             "type": "string",
-            "description": "total (all industries covered), group (several sections together), section (a main industry) or part (a piece of a section, 2026 only). Groups, sections and parts overlap."
+            "description": "total (all industries covered), group (several sections together), section (a main industry) or part (a finer industry; 2026 only, except computer and phone repair). Groups, sections and parts overlap."
           },
           {
             "name": "nace_code",

@@ -13,7 +13,7 @@ Updated annually.
 
 - `data/business-ai-use.csv`: share of businesses using AI, by country and year.
 - `data/by-size.csv`: small, medium and large businesses.
-- `data/by-industry.csv`: main industries since 2021, and finer ones for 2026.
+- `data/by-industry.csv`: main industries, most of them since 2021, and finer ones for 2026.
 - `data/by-kind.csv`: kinds of AI used.
 - `data/by-purpose.csv`: what it is used for, such as marketing or accounting.
 
@@ -22,11 +22,11 @@ For people rather than businesses, see [generative AI use in Europe](https://dat
 ## Caveats
 
 - **Using AI can mean one tool in one office.** These are shares of firms, not of workers.
-- **The question changed in 2025.** It added making pictures, video or sound, and began to mention generative AI. It was the same in 2025 and 2026. The added kind can't explain the rise since 2021: 23% of businesses used two or more kinds in 2026, three times the share using any at all in 2021.
+- **The question changed in 2025.** It added making pictures, video or sound, began to mention generative AI, and named writing computer code as one use. It was the same in 2025 and 2026. The new wording may have added some users, but the added kind can't explain the rise since 2021: 23% of businesses used two or more kinds in 2026, three times the share using any at all in 2021.
 - **The survey didn't ask about AI in 2022.**
 - **What AI is used for covers fewer countries in 2026.** Nine EU countries, including France, Italy and Denmark, have no figures, so don't compare that EU average with earlier years.
 - **Industry figures for 2021 to 2025 are Eurostat's estimates**, made to fit a new classification.
-- **Some figures are shaky or missing.** See the `status` column. The method changed in the Netherlands in 2025 and in France in 2023, and Sweden has a break in 2023. Denmark's fall from 24% in 2021 to 15% in 2023 is not explained.
+- **Some figures are shaky or missing.** See the `status` column. The Dutch method changed in 2025, so compare 2025 with 2026 but not with earlier years. France and Sweden have a break in 2023. Denmark's fall from 24% in 2021 to 15% in 2023 is not explained.
 
 ## Source and licence
 
