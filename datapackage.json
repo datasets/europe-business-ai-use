@@ -488,8 +488,8 @@
         "padding": {
           "left": 5,
           "top": 5,
-          "right": 150,
-          "bottom": 5
+          "right": 8,
+          "bottom": 8
         },
         "transform": [
           {
